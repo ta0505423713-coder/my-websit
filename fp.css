@@ -1,0 +1,320 @@
+
+         h1{
+            color: rgb(78, 74, 109);
+            font-family: Tahoma, sans-serif;
+            font-size: 36px;
+            font-weight: bold;
+            text-decoration:  black; 
+
+        }
+    p{
+        color: black;
+        font-weight: 600;
+        font-family: verdana, times, sans-serif;
+       
+    }
+     .main h2{
+        color: rgb(255, 255, 255);
+        font-family: verdana, times, sans-serif;
+        overflow: auto;
+        margin-top: 40px;
+      margin-left: auto;
+      margin-right: auto;
+      width: 200px;
+      padding: 10px;
+      background-color: #D23369;
+      font-weight: bold;
+      text-align: center;
+      border-radius: 30px;
+    }
+    .photo h2{
+        color: rgb(255, 255, 255);
+        font-family: verdana, times, sans-serif;
+        overflow: auto;
+        margin-top: 40px;
+      margin-left: auto;
+      margin-right: auto;
+      width: 200px;
+      padding: 10px;
+      background-color: #D23369;
+      font-weight: bold;
+      text-align: center;
+      border-radius: 30px;
+    }
+    .footer h2{
+        color: rgb(255, 255, 255);
+        font-family: verdana, times, sans-serif;
+        overflow: auto;
+        margin-top: 40px;
+      margin-left: auto;
+      margin-right: auto;
+      width: 200px;
+      padding: 10px;
+      background-color: #D23369;
+      font-weight: bold;
+      text-align: center;
+      border-radius: 30px;
+    }
+    .footer p{
+        color: #bebabc;
+    }
+    body{
+        font-family: 'tahoma', 'open sans', sans-serif;
+        background-color: white;
+    }
+    .main{
+        overflow: auto;
+        text-align: center;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    .menu{
+        background-color: #3f0071;
+    }
+    .photo{
+        background-color: rgba(15, 16, 11, 0.03);
+        overflow: auto;
+        padding-top: 20px;
+        padding-bottom: 40px;
+        text-align: center;
+        background-color: #D8D9CF;
+    }
+    .footer{
+        background-color: #3f0071;
+        overflow: auto;
+        padding-top: 20px;
+        padding-bottom: 40px;
+        text-align: center;
+    }
+    .photo img{
+        border-radius: 6px;
+        border-style: solid;
+        background-color: #ad97adcb;
+        margin: 2px;
+        object-fit: fill;
+        object-position: center;
+    }
+    .menu ul{
+        text-align: center;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        text-decoration: none;
+    }
+    .menu li{
+        display: inline-block;
+        text-align: center;
+    }
+    .menu li a{
+        display: inline-block;
+        height: auto;
+        width: 150px;
+        color: #f5f5f5;
+        background-color: #9c254d;
+        padding: 10px;
+        margin: 4px;
+        text-align: center;
+        font-size:18px;
+        font-weight: bold;
+        text-decoration: none;
+        border-radius: 4px;
+    }
+    .menu li a:hover{
+        background-color: cornflowerblue;
+    }
+    .footer ul{
+        text-align: center;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        text-decoration: none;
+    }
+    .footer li{
+        display: inline-block;
+        text-align: center;
+    }
+    .footer li a{
+        display: inline-block;
+        height: auto;
+        width: auto;
+        color: #333333;
+        background-color: #D23369;
+        padding: 10px;
+        margin: 4px;
+        text-align: center;
+        font-size:16px;
+        font-weight: bold;
+        text-decoration: none;
+    }
+    .footer li a:hover{
+        background-color: #d6d599;
+    }
+.w1{
+    background-color: #D8D9CF;
+}.w2{
+    background-color: #D8D9CF;
+}.w3{
+    background-color: #D8D9CF;
+}.w4{
+    background-color: #D8D9CF;
+}.w5{
+    background-color: #D8D9CF;
+}.w6{
+    background-color: #D8D9CF;
+}.w7{
+    background-color: #D8D9CF;
+}.w8{
+    background-color: #D8D9CF;
+}.w9{
+    background-color: #D8D9CF;
+}.w10{
+    background-color: #D8D9CF;
+}.w1{
+    background-color: #D8D9CF;
+}
+.mmm h2{
+    color: rgb(255, 255, 255);
+    font-family: verdana, times, sans-serif;
+    overflow: auto;
+    margin-top: 40px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 200px;
+  padding: 10px;
+  background-color: #D23369;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 30px;
+}
+.mmm{
+    overflow: auto;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.mmm img{
+    border-radius:5px;
+    border-style: double;
+    background-color: #FF597B;
+    margin: 2px;
+    object-fit: fill;
+    object-position: center;
+}
+
+
+
+
+
+
+
+/* Force all items into a single row */
+.hmove {
+    display: flex;
+}
+.hitem {
+    width: 100%;
+    flex-shrink: 0;
+}
+.hwrap {
+    overflow: hidden;
+}
+
+/* Move items from right to left */
+@keyframes tickerh {
+    0% {
+        transform: translatex(100%);
+    }
+    100% {
+        transform: translatex(-400%);
+    }
+}
+.hmove {
+    animation: tickerh linear 40s infinite;
+}
+.hmove:hover {
+    animation-play-state: paused;
+}
+
+
+
+
+
+
+
+.fa {
+    padding: 10px; /* Adjust as needed */
+    font-size: 24px; /* Icon size */
+    text-align: center;
+    text-decoration: none;
+    margin: 5px; /* Add some spacing between icons */
+}
+
+/* Set specific colors for each brand */
+.fa-facebook {
+    background: #3B5998; /* Facebook blue */
+    color: white;
+}
+
+.fa-twitter {
+    background: #55ACEE; /* Twitter blue */
+    color: white;
+}
+
+/* Add a hover effect if you want */
+.fa:hover {
+    opacity: 0.7;
+}
+
+
+
+
+
+
+
+/* styles.css */
+
+/* Slider container */
+.slider-container {
+    display: flex;
+    overflow: hidden;
+}
+
+/* Individual slide */
+.slide {
+    flex: 1;
+    transition: opacity 0.5s;
+    display: none;
+}
+
+/* Navigation buttons */
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 24px;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+/* Fading animation */
+.fade {
+    opacity: 1;
+}
+
+/* Active slide */
+.active {
+    opacity: 1;
+}
+
+
+
+
+
+
+
